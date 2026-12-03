@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Quickly add, remove and backup GitHub repositories to a centralised location."
 readme = "README.md"
 
-requires-python = ">=3.14, <3.15" # Enforce strict upper bound
+requires-python = "~=3.14.0" # Enforce strict upper bound
 
 dependencies = ["gitpython~=3.2.1", "pyside6-essentials~=6.12.0"]
 
@@ -12,4 +12,8 @@ dependencies = ["gitpython~=3.2.1", "pyside6-essentials~=6.12.0"]
 Repository = "https://github.com/r0fld4nc3/PyGitDatBack"
 
 [dependency-groups]
-dev = ["nuitka~=4.3.1", "pyinstaller~=6.18.0"]
+dev = ["nuitka~=4.3.5", "pyinstaller~=6.22.0"]
+
+[tool.uv]
+required-version = ">=0.9.17"
+exclude-newer = "P7D"         # Ignore package versions uploaded less than x time ago
